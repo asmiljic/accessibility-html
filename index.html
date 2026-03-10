@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlantMe — Indoor Plants & Accessories</title>
+  <meta name="description" content="PlantMe sells beautiful indoor plants and accessories. Subscribe to our newsletter for news and promotions." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Skip navigation link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER / NAV
+  ============================================================ -->
+  <header role="banner">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="/" class="logo" aria-label="PlantMe — go to homepage">
+        <!-- Decorative SVG leaf icon -->
+        <svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="14" height="14" rx="2" fill="#3d6b55"/>
+          <rect x="16" width="16" height="16" rx="2" fill="#3d6b55" opacity="0.6"/>
+          <rect y="16" width="16" height="16" rx="2" fill="#3d6b55" opacity="0.4"/>
+        </svg>
+        <span class="logo-text">PlantMe</span>
+      </a>
+
+      <!-- Primary navigation -->
+      <nav aria-label="Primary navigation">
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+
+        <ul id="primary-nav-list" role="list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#sitemap">Site Map</a></li>
+          <!-- Language dropdown -->
+          <li class="lang-item">
+            <button
+              class="lang-btn"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-label="Select language, currently English"
+              id="lang-btn"
+            >
+              Eng <span aria-hidden="true">▾</span>
+            </button>
+            <ul
+              role="listbox"
+              aria-labelledby="lang-btn"
+              class="lang-dropdown"
+              id="lang-dropdown"
+              hidden
+            >
+              <li role="option" aria-selected="true" tabindex="0">English</li>
+              <li role="option" aria-selected="false" tabindex="0">Українська</li>
+              <li role="option" aria-selected="false" tabindex="0">Deutsch</li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Search -->
+      <form class="search-form" role="search" action="#" method="get">
+        <label for="site-search" class="sr-only">Search this site</label>
+        <input
+          id="site-search"
+          type="search"
+          name="q"
+          placeholder="Search this site"
+          autocomplete="off"
+          aria-label="Search this site"
+        />
+        <button type="submit" aria-label="Submit search">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- ── HERO SECTION ─────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-text">
+        <h1 id="hero-heading">Lorem ipsum dolor sit amet</h1>
+        <p class="hero-subtitle">Lorem ipsum dolor sit amet</p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt phasere eu
+          risus cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet,
+          sagittis, ut ultrices. Urna hendrerit morbi sed gravida. Nulla aliquam ac diam amet,
+          sagittis, ut ultrices. Urna hendrerit morbi sed gravida. Lorem ipsum dolor sit amet,
+          consectetur adipiscing elit.
+        </p>
+        <a href="#contact" class="btn btn-primary">Buy Now</a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://picsum.photos/seed/monstera/700/480"
+          alt="Close-up of lush green tropical monstera leaves with water droplets"
+          width="700"
+          height="480"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <!-- ── ABOUT CARDS SECTION ──────────────────────────────────── -->
+    <section id="about" class="cards-section" aria-labelledby="cards-heading">
+      <h2 id="cards-heading" class="sr-only">About PlantMe</h2>
+
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <article class="card" aria-labelledby="about-card-1-heading">
+          <div class="card-image">
+            <img
+              src="https://picsum.photos/seed/plants1/400/260"
+              alt="Lush green indoor plants arranged in a bright room"
+              width="400"
+              height="260"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <h2 id="about-card-1-heading">About Us</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt phasere
+              eu risus cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet,
+              sagittis, ut ultrices. Urna hendrerit morbi sed gravida. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Eleifend tincidunt phasere eu risus cursus.
+            </p>
+            <a href="#about-detail-1" class="card-link">
+              Learn more about <span class="sr-only">PlantMe's story</span>→
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card" aria-labelledby="about-card-2-heading">
+          <div class="card-image">
+            <img
+              src="https://picsum.photos/seed/plants2/400/260"
+              alt="Team members tending to potted plants in a greenhouse"
+              width="400"
+              height="260"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <h2 id="about-card-2-heading">About Us 2</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eleifend tincidunt phasere
+              eu risus cursus. Senectus sed maecenas viverra tempus at. Nulla aliquam ac diam amet,
+              sagittis, ut ultrices. Urna hendrerit morbi sed gravida. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Eleifend tincidunt phasere eu risus cursus.
+            </p>
+            <a href="#about-detail-2" class="card-link">
+              Learn more about <span class="sr-only">our team</span>→
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ──────────────────────────────────────── -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-wrapper">
+
+        <!-- Contact info panel -->
+        <div class="contact-info" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact Us</h2>
+          <p>Fill up the form and our Team will get back to you within 24 hours. Happy to see your message!</p>
+
+          <address>
+            <ul role="list" class="contact-details">
+              <li>
+                <svg aria-hidden="true" focusable="false" class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                <a href="tel:+380931132456">+380 93 11 32 456</a>
+              </li>
+              <li>
+                <svg aria-hidden="true" focusable="false" class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <a href="mailto:example@gmail.com">example@gmail.com</a>
+              </li>
+              <li>
+                <svg aria-hidden="true" focusable="false" class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                <span>Pletniurme 5a, Lviv</span>
+              </li>
+            </ul>
+          </address>
+
+          <div class="contact-plant">
+            <img
+              src="https://picsum.photos/seed/plant-pot/200/180"
+              alt="A potted monstera plant on a white surface"
+              width="160"
+              height="180"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Social links -->
+          <nav aria-label="Social media links">
+            <ul role="list" class="social-links">
+              <li>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="PlantMe on Facebook (opens in new tab)">
+                  <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="PlantMe on Instagram (opens in new tab)">
+                  <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="PlantMe on Twitter (opens in new tab)">
+                  <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrapper">
+          <form
+            id="contact-form"
+            class="contact-form"
+            action="#"
+            method="post"
+            novalidate
+            aria-label="Contact form"
+          >
+            <!-- Name row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">
+                  First Name <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="first-name"
+                  name="first-name"
+                  autocomplete="given-name"
+                  required
+                  aria-required="true"
+                  aria-describedby="first-name-error"
+                />
+                <span id="first-name-error" class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="last-name">
+                  Last Name <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="last-name"
+                  name="last-name"
+                  autocomplete="family-name"
+                  required
+                  aria-required="true"
+                  aria-describedby="last-name-error"
+                  placeholder="Doe"
+                />
+                <span id="last-name-error" class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Email / Phone row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="example@gmail.com"
+                  aria-describedby="email-hint"
+                />
+                <span id="email-hint" class="field-hint">We will never share your email.</span>
+              </div>
+
+              <div class="form-group phone-group">
+                <label for="phone">Phone Number</label>
+                <div class="phone-input-wrapper">
+                  <label for="phone-code" class="sr-only">Country code</label>
+                  <select id="phone-code" name="phone-code" autocomplete="tel-country-code" aria-label="Country code">
+                    <option value="+380">+380</option>
+                    <option value="+1">+1</option>
+                    <option value="+44">+44</option>
+                    <option value="+49">+49</option>
+                  </select>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel-national"
+                    placeholder="00 000 00 00"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Role selection (radio group) -->
+            <fieldset class="role-fieldset">
+              <legend>I am a <span class="sr-only">(select one)</span></legend>
+              <div class="radio-group" role="group">
+                <label class="radio-label">
+                  <input type="radio" name="role" value="ui-developer" checked />
+                  <span>UI Developer</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="role" value="ui-ux-designer" />
+                  <span>UI/UX Designer</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="role" value="accessibility-expert" />
+                  <span>Accessibility Expert</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="role" value="qa-engineer" />
+                  <span>QA Engineer</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="role" value="other" />
+                  <span>Other</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Text here…"
+                aria-describedby="message-hint"
+              ></textarea>
+              <span id="message-hint" class="field-hint">Maximum 500 characters.</span>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="terms1" value="yes" />
+                <span>Accept the Terms</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="terms2" value="yes" checked />
+                <span>Accept the Terms 2</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+
+      <!-- Brand + newsletter -->
+      <div class="footer-brand">
+        <a href="/" class="logo footer-logo" aria-label="PlantMe — go to homepage">
+          <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect width="14" height="14" rx="2" fill="#ffffff"/>
+            <rect x="16" width="16" height="16" rx="2" fill="#ffffff" opacity="0.6"/>
+            <rect y="16" width="16" height="16" rx="2" fill="#ffffff" opacity="0.4"/>
+          </svg>
+          <span class="logo-text">PlantMe</span>
+        </a>
+        <p>Subscribe and be the first to know about our news and promotions.</p>
+
+        <form class="newsletter-form" action="#" method="post" aria-label="Newsletter subscription">
+          <label for="newsletter-email" class="sr-only">Your email address</label>
+          <input
+            id="newsletter-email"
+            type="email"
+            name="newsletter-email"
+            placeholder="example@gmail.com"
+            autocomplete="email"
+            aria-required="true"
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Footer nav -->
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav-list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li id="blog"><a href="#blog-posts">Blog</a></li>
+          <li id="sitemap"><a href="#sitemap-page">Site Map</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact info -->
+      <address class="footer-contacts">
+        <strong>Contacts</strong>
+        <p><a href="tel:+380630720121">+38 063 072 0121</a></p>
+        <p><a href="mailto:plantme.store@gmail.com">plantme.store@gmail.com</a></p>
+        <!-- Payment icons -->
+        <div class="payment-icons" aria-label="Accepted payment methods: Visa and Mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" width="50" height="16" loading="lazy" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard" width="36" height="28" loading="lazy" />
+        </div>
+      </address>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p><small>&copy; 2022 PlantMe. All Rights Reserved.</small></p>
+      <nav aria-label="Legal navigation">
+        <ul role="list" class="legal-links">
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#language">Language</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    /* ── Mobile nav toggle ─────────────────────────────────────── */
+    const navToggle = document.querySelector('.nav-toggle');
+    const navList = document.getElementById('primary-nav-list');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isOpen));
+      navList.classList.toggle('is-open');
+    });
+
+    /* Close nav when focus moves outside */
+    document.addEventListener('focusin', (e) => {
+      const nav = document.querySelector('nav[aria-label="Primary navigation"]');
+      if (!nav.contains(e.target)) {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navList.classList.remove('is-open');
+      }
+    });
+
+    /* ── Language dropdown ─────────────────────────────────────── */
+    const langBtn = document.getElementById('lang-btn');
+    const langDropdown = document.getElementById('lang-dropdown');
+
+    langBtn.addEventListener('click', () => {
+      const isExpanded = langBtn.getAttribute('aria-expanded') === 'true';
+      langBtn.setAttribute('aria-expanded', String(!isExpanded));
+      langDropdown.hidden = isExpanded;
+      if (!isExpanded) {
+        langDropdown.querySelector('[role="option"]').focus();
+      }
+    });
+
+    langDropdown.addEventListener('keydown', (e) => {
+      const options = [...langDropdown.querySelectorAll('[role="option"]')];
+      const idx = options.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown') { e.preventDefault(); options[(idx + 1) % options.length].focus(); }
+      if (e.key === 'ArrowUp')   { e.preventDefault(); options[(idx - 1 + options.length) % options.length].focus(); }
+      if (e.key === 'Escape')    { langBtn.setAttribute('aria-expanded', 'false'); langDropdown.hidden = true; langBtn.focus(); }
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        options.forEach(o => o.setAttribute('aria-selected', 'false'));
+        document.activeElement.setAttribute('aria-selected', 'true');
+        langBtn.setAttribute('aria-label', `Select language, currently ${document.activeElement.textContent}`);
+        langBtn.setAttribute('aria-expanded', 'false');
+        langDropdown.hidden = true;
+        langBtn.focus();
+      }
+    });
+
+    /* Close dropdown on outside click */
+    document.addEventListener('click', (e) => {
+      if (!langBtn.contains(e.target) && !langDropdown.contains(e.target)) {
+        langBtn.setAttribute('aria-expanded', 'false');
+        langDropdown.hidden = true;
+      }
+    });
+
+    /* ── Inline form validation ────────────────────────────────── */
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let firstError = null;
+
+      const firstName = document.getElementById('first-name');
+      const firstNameError = document.getElementById('first-name-error');
+      if (!firstName.value.trim()) {
+        firstNameError.textContent = 'First name is required.';
+        firstName.setAttribute('aria-invalid', 'true');
+        firstError = firstError || firstName;
+      } else {
+        firstNameError.textContent = '';
+        firstName.removeAttribute('aria-invalid');
+      }
+
+      const lastName = document.getElementById('last-name');
+      const lastNameError = document.getElementById('last-name-error');
+      if (!lastName.value.trim()) {
+        lastNameError.textContent = 'Last name is required.';
+        lastName.setAttribute('aria-invalid', 'true');
+        firstError = firstError || lastName;
+      } else {
+        lastNameError.textContent = '';
+        lastName.removeAttribute('aria-invalid');
+      }
+
+      if (firstError) {
+        firstError.focus();
+      } else {
+        /* Success: announce to screen readers */
+        const status = document.createElement('p');
+        status.setAttribute('role', 'status');
+        status.setAttribute('aria-live', 'polite');
+        status.textContent = 'Your message has been sent. Thank you!';
+        form.replaceWith(status);
+      }
+    });
+  </script>
+
+</body>
+</html>
